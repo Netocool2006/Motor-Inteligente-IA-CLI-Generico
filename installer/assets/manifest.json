@@ -1,0 +1,9 @@
+{
+  "created_at": "2026-03-20T17:47:49.715349",
+  "python_url": "https://www.python.org/ftp/python/3.12.9/python-3.12.9-embed-amd64.zip",
+  "ollama_model": "qwen3:1.7b",
+  "projects": [
+    "Motor_Inteligente_IA"
+  ],
+  "version": "1.0.0"
+}

@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.pyo
+*.dll
+*.exe
+*.bin
+*.tar
+*.zip
+.env
+credentials.json
+motor_auth.json
+installer/assets/ollama/
+installer/assets/model/
